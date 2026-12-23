@@ -1,0 +1,926 @@
+[{
+  "recordType": "archive_item",
+  "identifier": "download_more",
+  "title": "PopularBRAdownloadmore",
+  "mediaType": "texts",
+  "creator": null,
+  "publisher": null,
+  "date": null,
+  "publicDate": "2019-01-21",
+  "language": null,
+  "licenseUrl": null,
+  "isOpenLicense": false,
+  "downloads": 18092135,
+  "downloadsMonth": 2956,
+  "downloadsWeek": 775,
+  "rating": 4.33,
+  "reviewsCount": 4,
+  "itemSize": 32193701,
+  "formats": [
+    "JSON",
+    "ZIP"
+  ],
+  "collections": [
+    "opensource_media",
+    "community"
+  ],
+  "subjects": [
+    "brapopurt"
+  ],
+  "description": "lsskoeejsae",
+  "url": "https://archive.org/details/download_more",
+  "detailsUrl": "https://archive.org/details/download_more",
+  "thumbnailUrl": "https://archive.org/services/img/download_more",
+  "files": []
+},
+{
+  "recordType": "archive_item",
+  "identifier": "surahalmulkpdf",
+  "title": "Surah Al Mulk",
+  "mediaType": "texts",
+  "creator": null,
+  "publisher": null,
+  "date": null,
+  "publicDate": "2020-04-01",
+  "language": "Arabic",
+  "licenseUrl": null,
+  "isOpenLicense": false,
+  "downloads": 11929752,
+  "downloadsMonth": 404449,
+  "downloadsWeek": 119273,
+  "rating": 5,
+  "reviewsCount": 1,
+  "itemSize": 5258077,
+  "formats": [
+    "Daisy",
+    "DjVuTXT",
+    "EPUB",
+    "OCR Page Index",
+    "OCR Search Text",
+    "Text PDF"
+  ],
+  "collections": [
+    "folkscanomy_religion_quran",
+    "folkscanomy_religion",
+    "folkscanomy"
+  ],
+  "subjects": [
+    "Surah Al Mulk"
+  ],
+  "description": "Surah Al Mulk",
+  "url": "https://archive.org/details/surahalmulkpdf",
+  "detailsUrl": "https://archive.org/details/surahalmulkpdf",
+  "thumbnailUrl": "https://archive.org/services/img/surahalmulkpdf",
+  "files": []
+},
+{
+  "recordType": "archive_item",
+  "identifier": "notsnd",
+  "title": "notsnd-bra",
+  "mediaType": "texts",
+  "creator": null,
+  "publisher": null,
+  "date": null,
+  "publicDate": "2019-03-11",
+  "language": null,
+  "licenseUrl": null,
+  "isOpenLicense": false,
+  "downloads": 7306008,
+  "downloadsMonth": 103,
+  "downloadsWeek": 24,
+  "rating": null,
+  "reviewsCount": null,
+  "itemSize": 3888665,
+  "formats": [
+    "JSON",
+    "ZIP"
+  ],
+  "collections": [
+    "opensource_media",
+    "community"
+  ],
+  "subjects": [
+    "notsnd"
+  ],
+  "description": "notsnd",
+  "url": "https://archive.org/details/notsnd",
+  "detailsUrl": "https://archive.org/details/notsnd",
+  "thumbnailUrl": "https://archive.org/services/img/notsnd",
+  "files": []
+},
+{
+  "recordType": "archive_item",
+  "identifier": "Surah-al-waqiah",
+  "title": "Surah-al-waqiah",
+  "mediaType": "texts",
+  "creator": null,
+  "publisher": null,
+  "date": null,
+  "publicDate": "2020-04-01",
+  "language": "English",
+  "licenseUrl": null,
+  "isOpenLicense": false,
+  "downloads": 6942269,
+  "downloadsMonth": 187640,
+  "downloadsWeek": 57412,
+  "rating": null,
+  "reviewsCount": null,
+  "itemSize": 24676546,
+  "formats": [
+    "Daisy",
+    "DjVuTXT",
+    "EPUB",
+    "Text PDF"
+  ],
+  "collections": [
+    "opensource",
+    "community"
+  ],
+  "subjects": [
+    "Surah-al-waqiah"
+  ],
+  "description": "Surah-al-waqiah",
+  "url": "https://archive.org/details/Surah-al-waqiah",
+  "detailsUrl": "https://archive.org/details/Surah-al-waqiah",
+  "thumbnailUrl": "https://archive.org/services/img/Surah-al-waqiah",
+  "files": []
+},
+{
+  "recordType": "archive_item",
+  "identifier": "atomic-habits-pdfdrive",
+  "title": "Atomic Habits ( PDFDrive )",
+  "mediaType": "texts",
+  "creator": null,
+  "publisher": null,
+  "date": null,
+  "publicDate": "2021-05-08",
+  "language": "eng",
+  "licenseUrl": null,
+  "isOpenLicense": false,
+  "downloads": 6722344,
+  "downloadsMonth": 228452,
+  "downloadsWeek": 56953,
+  "rating": 4.83,
+  "reviewsCount": 6,
+  "itemSize": 134227640,
+  "formats": [
+    "Daisy",
+    "DjVuTXT",
+    "EPUB",
+    "OCR Page Index",
+    "OCR Search Text",
+    "Text PDF"
+  ],
+  "collections": [
+    "folkscanomy_miscellaneous",
+    "folkscanomy"
+  ],
+  "subjects": [
+    "book"
+  ],
+  "description": "book",
+  "url": "https://archive.org/details/atomic-habits-pdfdrive",
+  "detailsUrl": "https://archive.org/details/atomic-habits-pdfdrive",
+  "thumbnailUrl": "https://archive.org/services/img/atomic-habits-pdfdrive",
+  "files": []
+},
+{
+  "recordType": "archive_item",
+  "identifier": "tv_20231015_20231015",
+  "title": "tv",
+  "mediaType": "texts",
+  "creator": null,
+  "publisher": null,
+  "date": null,
+  "publicDate": "2023-10-15",
+  "language": null,
+  "licenseUrl": null,
+  "isOpenLicense": false,
+  "downloads": 6564745,
+  "downloadsMonth": 3,
+  "downloadsWeek": 0,
+  "rating": null,
+  "reviewsCount": null,
+  "itemSize": 31084,
+  "formats": [],
+  "collections": [
+    "emptyfiles",
+    "community"
+  ],
+  "subjects": [
+    "Txt"
+  ],
+  "description": "Txt",
+  "url": "https://archive.org/details/tv_20231015_20231015",
+  "detailsUrl": "https://archive.org/details/tv_20231015_20231015",
+  "thumbnailUrl": "https://archive.org/services/img/tv_20231015_20231015",
+  "files": []
+},
+{
+  "recordType": "archive_item",
+  "identifier": "policy_20191010",
+  "title": "policy",
+  "mediaType": "texts",
+  "creator": null,
+  "publisher": null,
+  "date": null,
+  "publicDate": "2019-10-10",
+  "language": "English",
+  "licenseUrl": null,
+  "isOpenLicense": false,
+  "downloads": 6134297,
+  "downloadsMonth": 35,
+  "downloadsWeek": 6,
+  "rating": null,
+  "reviewsCount": null,
+  "itemSize": 17417,
+  "formats": [
+    "HTML"
+  ],
+  "collections": [
+    "opensource",
+    "community"
+  ],
+  "subjects": [
+    "new"
+  ],
+  "description": "policy",
+  "url": "https://archive.org/details/policy_20191010",
+  "detailsUrl": "https://archive.org/details/policy_20191010",
+  "thumbnailUrl": "https://archive.org/services/img/policy_20191010",
+  "files": []
+},
+{
+  "recordType": "archive_item",
+  "identifier": "Cantorion_sheet_music_collection",
+  "title": "Cantorion sheet music collection",
+  "mediaType": "texts",
+  "creator": null,
+  "publisher": null,
+  "date": null,
+  "publicDate": "2009-02-13",
+  "language": "English",
+  "licenseUrl": "http://creativecommons.org/licenses/publicdomain/",
+  "isOpenLicense": true,
+  "downloads": 5636610,
+  "downloadsMonth": 13640,
+  "downloadsWeek": 3322,
+  "rating": 3.33,
+  "reviewsCount": 3,
+  "itemSize": 6388231583,
+  "formats": [
+    "Additional Text PDF",
+    "Animated GIF",
+    "Cloth Cover Detection Log",
+    "Daisy",
+    "DjVuTXT",
+    "EPUB",
+    "Image Container PDF",
+    "LCP Encrypted EPUB",
+    "OCR Page Index",
+    "OCR Search Text",
+    "Text PDF"
+  ],
+  "collections": [
+    "folkscanomy_music",
+    "folkscanomy"
+  ],
+  "subjects": [
+    "sheet music"
+  ],
+  "description": "A large collection of sheet music from http://cantorion.org",
+  "url": "https://archive.org/details/Cantorion_sheet_music_collection",
+  "detailsUrl": "https://archive.org/details/Cantorion_sheet_music_collection",
+  "thumbnailUrl": "https://archive.org/services/img/Cantorion_sheet_music_collection",
+  "files": []
+},
+{
+  "recordType": "archive_item",
+  "identifier": "simpsons-lat.375923",
+  "title": "simpsons-lat.375923",
+  "mediaType": "texts",
+  "creator": null,
+  "publisher": null,
+  "date": null,
+  "publicDate": "2019-07-31",
+  "language": "English",
+  "licenseUrl": null,
+  "isOpenLicense": false,
+  "downloads": 4765419,
+  "downloadsMonth": 8,
+  "downloadsWeek": 2,
+  "rating": null,
+  "reviewsCount": null,
+  "itemSize": 157099,
+  "formats": [
+    "Unknown"
+  ],
+  "collections": [
+    "opensource",
+    "community"
+  ],
+  "subjects": [
+    "asd",
+    "asdf"
+  ],
+  "description": "asd",
+  "url": "https://archive.org/details/simpsons-lat.375923",
+  "detailsUrl": "https://archive.org/details/simpsons-lat.375923",
+  "thumbnailUrl": "https://archive.org/services/img/simpsons-lat.375923",
+  "files": []
+},
+{
+  "recordType": "archive_item",
+  "identifier": "TheCompleteBookOfEnochStandardEnglishVersionJayWinter",
+  "title": "The Complete Book Of Enoch, Standard English Version Jay Winter",
+  "mediaType": "texts",
+  "creator": null,
+  "publisher": null,
+  "date": null,
+  "publicDate": "2018-04-03",
+  "language": "English",
+  "licenseUrl": null,
+  "isOpenLicense": false,
+  "downloads": 3913133,
+  "downloadsMonth": 167025,
+  "downloadsWeek": 37009,
+  "rating": 4.5,
+  "reviewsCount": 2,
+  "itemSize": 104058343,
+  "formats": [
+    "Daisy",
+    "DjVuTXT",
+    "EPUB",
+    "JPEG Thumb",
+    "Text PDF"
+  ],
+  "collections": [
+    "folkscanomy_miscellaneous",
+    "folkscanomy"
+  ],
+  "subjects": [
+    "Enoch",
+    "Nephelim"
+  ],
+  "description": "The Book of Enoch",
+  "url": "https://archive.org/details/TheCompleteBookOfEnochStandardEnglishVersionJayWinter",
+  "detailsUrl": "https://archive.org/details/TheCompleteBookOfEnochStandardEnglishVersionJayWinter",
+  "thumbnailUrl": "https://archive.org/services/img/TheCompleteBookOfEnochStandardEnglishVersionJayWinter",
+  "files": []
+},
+{
+  "recordType": "archive_item",
+  "identifier": "sayedshoaib760_yahoo_002",
+  "title": "002",
+  "mediaType": "texts",
+  "creator": null,
+  "publisher": null,
+  "date": null,
+  "publicDate": "2017-08-24",
+  "language": "Arabic",
+  "licenseUrl": null,
+  "isOpenLicense": false,
+  "downloads": 3677684,
+  "downloadsMonth": 1740,
+  "downloadsWeek": 116,
+  "rating": 4.67,
+  "reviewsCount": 3,
+  "itemSize": 309561195,
+  "formats": [
+    "Cloth Cover Detection Log",
+    "DjVuTXT",
+    "EPUB",
+    "OCR Page Index",
+    "OCR Search Text",
+    "Text PDF"
+  ],
+  "collections": [
+    "islamic_studies",
+    "folkscanomy_religion",
+    "folkscanomy"
+  ],
+  "subjects": [
+    "القران ، الكريم، كامل"
+  ],
+  "description": "القران الكريم كامل pdf",
+  "url": "https://archive.org/details/sayedshoaib760_yahoo_002",
+  "detailsUrl": "https://archive.org/details/sayedshoaib760_yahoo_002",
+  "thumbnailUrl": "https://archive.org/services/img/sayedshoaib760_yahoo_002",
+  "files": []
+},
+{
+  "recordType": "archive_item",
+  "identifier": "Morekic",
+  "title": "Morekic",
+  "mediaType": "texts",
+  "creator": null,
+  "publisher": null,
+  "date": null,
+  "publicDate": "2018-07-23",
+  "language": null,
+  "licenseUrl": null,
+  "isOpenLicense": false,
+  "downloads": 3195400,
+  "downloadsMonth": 131,
+  "downloadsWeek": 27,
+  "rating": 2,
+  "reviewsCount": 1,
+  "itemSize": 2754586,
+  "formats": [
+    "JPEG Thumb",
+    "JSON",
+    "PNG"
+  ],
+  "collections": [
+    "opensource",
+    "community"
+  ],
+  "subjects": [
+    "Morekic"
+  ],
+  "description": "Morekic",
+  "url": "https://archive.org/details/Morekic",
+  "detailsUrl": "https://archive.org/details/Morekic",
+  "thumbnailUrl": "https://archive.org/services/img/Morekic",
+  "files": []
+},
+{
+  "recordType": "archive_item",
+  "identifier": "newrt-bra",
+  "title": "newrtbra",
+  "mediaType": "texts",
+  "creator": null,
+  "publisher": null,
+  "date": null,
+  "publicDate": "2019-03-01",
+  "language": null,
+  "licenseUrl": null,
+  "isOpenLicense": false,
+  "downloads": 3185536,
+  "downloadsMonth": 51,
+  "downloadsWeek": 9,
+  "rating": null,
+  "reviewsCount": null,
+  "itemSize": 21046562,
+  "formats": [
+    "JSON",
+    "ZIP"
+  ],
+  "collections": [
+    "opensource_media",
+    "community"
+  ],
+  "subjects": [
+    "newrt-bra"
+  ],
+  "description": "newrt-bra",
+  "url": "https://archive.org/details/newrt-bra",
+  "detailsUrl": "https://archive.org/details/newrt-bra",
+  "thumbnailUrl": "https://archive.org/services/img/newrt-bra",
+  "files": []
+},
+{
+  "recordType": "archive_item",
+  "identifier": "LundyWhyDoesHeDoThat",
+  "title": "Lundy Why Does He Do That",
+  "mediaType": "texts",
+  "creator": null,
+  "publisher": null,
+  "date": null,
+  "publicDate": "2018-02-02",
+  "language": "eng",
+  "licenseUrl": null,
+  "isOpenLicense": false,
+  "downloads": 3048235,
+  "downloadsMonth": 102847,
+  "downloadsWeek": 27557,
+  "rating": 3.5,
+  "reviewsCount": 4,
+  "itemSize": 1279898356,
+  "formats": [
+    "Daisy",
+    "DjVuTXT",
+    "EPUB",
+    "Text PDF"
+  ],
+  "collections": [
+    "folkscanomy_miscellaneous",
+    "folkscanomy"
+  ],
+  "subjects": [
+    "Relationship abuse"
+  ],
+  "description": "Are you in abusive relationship ? This book may be just what you need to finally get some answers",
+  "url": "https://archive.org/details/LundyWhyDoesHeDoThat",
+  "detailsUrl": "https://archive.org/details/LundyWhyDoesHeDoThat",
+  "thumbnailUrl": "https://archive.org/services/img/LundyWhyDoesHeDoThat",
+  "files": []
+},
+{
+  "recordType": "archive_item",
+  "identifier": "amusementsinmath16713gut",
+  "title": "Amusements in Mathematics",
+  "mediaType": "texts",
+  "creator": "Dudeney, Henry Ernest, 1857-1930",
+  "publisher": null,
+  "date": null,
+  "publicDate": "2006-12-07",
+  "language": "eng",
+  "licenseUrl": null,
+  "isOpenLicense": false,
+  "downloads": 2775218,
+  "downloadsMonth": 4124,
+  "downloadsWeek": 570,
+  "rating": 4.29,
+  "reviewsCount": 21,
+  "itemSize": 16163497,
+  "formats": [
+    "Hypertext",
+    "PNG",
+    "Text",
+    "XML",
+    "ZIP"
+  ],
+  "collections": [
+    "gutenberg"
+  ],
+  "subjects": [],
+  "description": "Book from Project Gutenberg: Amusements in Mathematics",
+  "url": "https://archive.org/details/amusementsinmath16713gut",
+  "detailsUrl": "https://archive.org/details/amusementsinmath16713gut",
+  "thumbnailUrl": "https://archive.org/services/img/amusementsinmath16713gut",
+  "files": []
+},
+{
+  "recordType": "archive_item",
+  "identifier": "MAME0.139RomCollectionByGhostware",
+  "title": "MAME0.139RomCollectionByGhostware",
+  "mediaType": "texts",
+  "creator": "Ghostware",
+  "publisher": null,
+  "date": null,
+  "publicDate": "2018-01-05",
+  "language": "English",
+  "licenseUrl": null,
+  "isOpenLicense": false,
+  "downloads": 2731203,
+  "downloadsMonth": 345792,
+  "downloadsWeek": 134086,
+  "rating": 4.33,
+  "reviewsCount": 13,
+  "itemSize": 38511795229,
+  "formats": [
+    "JPEG Thumb",
+    "PNG",
+    "ZIP"
+  ],
+  "collections": [
+    "messmame",
+    "softwarecapsules"
+  ],
+  "subjects": [
+    "MAME",
+    "037b5",
+    "0.139",
+    "Ghostware",
+    "GhostwarePA",
+    "Dataghost"
+  ],
+  "description": "MAME 0.139 Rom Collection By Ghostware",
+  "url": "https://archive.org/details/MAME0.139RomCollectionByGhostware",
+  "detailsUrl": "https://archive.org/details/MAME0.139RomCollectionByGhostware",
+  "thumbnailUrl": "https://archive.org/services/img/MAME0.139RomCollectionByGhostware",
+  "files": []
+},
+{
+  "recordType": "archive_item",
+  "identifier": "logoschannels",
+  "title": "LOGOS",
+  "mediaType": "texts",
+  "creator": null,
+  "publisher": null,
+  "date": null,
+  "publicDate": "2020-10-25",
+  "language": "English",
+  "licenseUrl": null,
+  "isOpenLicense": false,
+  "downloads": 2630919,
+  "downloadsMonth": 59897,
+  "downloadsWeek": 11713,
+  "rating": null,
+  "reviewsCount": null,
+  "itemSize": 2970779,
+  "formats": [
+    "JPEG Thumb",
+    "M3U",
+    "PNG"
+  ],
+  "collections": [
+    "opensource",
+    "community"
+  ],
+  "subjects": [
+    "logos"
+  ],
+  "description": "Logos",
+  "url": "https://archive.org/details/logoschannels",
+  "detailsUrl": "https://archive.org/details/logoschannels",
+  "thumbnailUrl": "https://archive.org/services/img/logoschannels",
+  "files": []
+},
+{
+  "recordType": "archive_item",
+  "identifier": "the-art-of-seduction-robert-greene",
+  "title": "the-art-of-seduction-robert-greene",
+  "mediaType": "texts",
+  "creator": "Robert Greene, author of The 48 Laws of Power, has a degree in classical literature. He lives in Los Angeles. Visit his Web site: www.seductionbook.com Joost Elffers is the producer of Viking Studio's best- selling The Secret Language of Birthdays, The Secret Language of Relationships, as well as Play with Your Food. He lives in New York City",
+  "publisher": null,
+  "date": "2009-11-22",
+  "publicDate": "2019-01-05",
+  "language": "eng",
+  "licenseUrl": null,
+  "isOpenLicense": false,
+  "downloads": 2587992,
+  "downloadsMonth": 62121,
+  "downloadsWeek": 12922,
+  "rating": 4,
+  "reviewsCount": 2,
+  "itemSize": 463685273,
+  "formats": [
+    "Daisy",
+    "DjVuTXT",
+    "EPUB",
+    "Text PDF"
+  ],
+  "collections": [
+    "folkscanomy_sexuality",
+    "folkscanomy"
+  ],
+  "subjects": [
+    "the- art- of - seduction"
+  ],
+  "description": "Don Juan in Mozart's opera Don Giovanni , a painting by Max Slevogt Seduction is the process of deliberately enticing a person, to engage in a relationship, to lead astray, as from duty, rectitude, or the like; to corrupt , to persuade or induce to engage in sexual behaviour . Strategies of seduction include conversation and sexual scripts, paralingual features, non-verbal communication , and short-term behavioural strategies. The word seduction stems from Latin and means literally \"leading astray. 2 As a result, the term may have a positive or negative connotation. Famous seducers from history or legend include Lilith , Giacomo Casanova , and the fictional character Don Juan . The emergence of the Internet and technology has supported the availability and the existence of a seduction community , which is based on discourse about seduction. This is predominately by \"pickup artists\" (PUA) . Seduction is also used within marketing to increase compliance and willingness. [7] Seduction, seen negatively, involves temptation and enticement , often sexual in nature, to lead someone astray into a behavioural choice they would not have made if they were not in a state of sexual arousal . Seen positively, seduction is a synonym for the act of charming someone—male or female—by an appeal to the senses, often with the goal of reducing unfounded fears and leading to their \"sexual emancipation.\" Some sides in contemporary academic debate state that the morality of seduction depends on the long-term impacts on the individuals concerned, rather than the act itself, and may not necessarily carry the negative connotations expressed in dictionary definitions.",
+  "url": "https://archive.org/details/the-art-of-seduction-robert-greene",
+  "detailsUrl": "https://archive.org/details/the-art-of-seduction-robert-greene",
+  "thumbnailUrl": "https://archive.org/services/img/the-art-of-seduction-robert-greene",
+  "files": []
+},
+{
+  "recordType": "archive_item",
+  "identifier": "zakat9iyam2011",
+  "title": "الزكاة والصيام2011",
+  "mediaType": "texts",
+  "creator": null,
+  "publisher": null,
+  "date": null,
+  "publicDate": "2011-07-16",
+  "language": "Arabic",
+  "licenseUrl": null,
+  "isOpenLicense": false,
+  "downloads": 2566398,
+  "downloadsMonth": 743,
+  "downloadsWeek": 180,
+  "rating": 4,
+  "reviewsCount": 2,
+  "itemSize": 64778291,
+  "formats": [
+    "Animated GIF",
+    "Cloth Cover Detection Log",
+    "DjVuTXT",
+    "EPUB",
+    "OCR Page Index",
+    "OCR Search Text",
+    "Text PDF"
+  ],
+  "collections": [
+    "islamic_studies",
+    "folkscanomy_religion",
+    "folkscanomy"
+  ],
+  "subjects": [],
+  "description": null,
+  "url": "https://archive.org/details/zakat9iyam2011",
+  "detailsUrl": "https://archive.org/details/zakat9iyam2011",
+  "thumbnailUrl": "https://archive.org/services/img/zakat9iyam2011",
+  "files": []
+},
+{
+  "recordType": "archive_item",
+  "identifier": "quran_20190715",
+  "title": "quran",
+  "mediaType": "texts",
+  "creator": null,
+  "publisher": null,
+  "date": null,
+  "publicDate": "2019-07-15",
+  "language": null,
+  "licenseUrl": null,
+  "isOpenLicense": false,
+  "downloads": 2535280,
+  "downloadsMonth": 179310,
+  "downloadsWeek": 40319,
+  "rating": 5,
+  "reviewsCount": 1,
+  "itemSize": 75698918,
+  "formats": [
+    "JSON",
+    "ZIP"
+  ],
+  "collections": [
+    "opensource_media",
+    "community"
+  ],
+  "subjects": [
+    "quran"
+  ],
+  "description": "quran_pages",
+  "url": "https://archive.org/details/quran_20190715",
+  "detailsUrl": "https://archive.org/details/quran_20190715",
+  "thumbnailUrl": "https://archive.org/services/img/quran_20190715",
+  "files": []
+},
+{
+  "recordType": "archive_item",
+  "identifier": "the-apothecary-diaries-light-novel-series",
+  "title": "The Apothecary Diaries Light Novels ( volumes 1-15)",
+  "mediaType": "texts",
+  "creator": "Natsu Hyūga",
+  "publisher": null,
+  "date": "2014-01-01",
+  "publicDate": "2024-02-08",
+  "language": "eng",
+  "licenseUrl": null,
+  "isOpenLicense": false,
+  "downloads": 2530476,
+  "downloadsMonth": 100336,
+  "downloadsWeek": 23178,
+  "rating": 4.74,
+  "reviewsCount": 29,
+  "itemSize": 2816750914,
+  "formats": [
+    "Daisy",
+    "DjVuTXT",
+    "EPUB",
+    "JPEG Thumb",
+    "LCP Encrypted EPUB",
+    "OCR Page Index",
+    "OCR Search Text",
+    "PNG",
+    "Text PDF"
+  ],
+  "collections": [
+    "folkscanomy_miscellaneous",
+    "folkscanomy"
+  ],
+  "subjects": [
+    "Apothecary Diaries",
+    "Light Novel"
+  ],
+  "description": "This is the translated Apothecary Diaries Light Novel series provided by yours truly! Enjoy! I'm no sure about the page issue, sorry! I hope you've all figured it out by now? Please be wary of slow updates, I’m human with a life and a job too.",
+  "url": "https://archive.org/details/the-apothecary-diaries-light-novel-series",
+  "detailsUrl": "https://archive.org/details/the-apothecary-diaries-light-novel-series",
+  "thumbnailUrl": "https://archive.org/services/img/the-apothecary-diaries-light-novel-series",
+  "files": []
+},
+{
+  "recordType": "archive_item",
+  "identifier": "funnysmsrt-bra",
+  "title": ":)smsrt-bra",
+  "mediaType": "texts",
+  "creator": null,
+  "publisher": null,
+  "date": null,
+  "publicDate": "2019-01-21",
+  "language": "English",
+  "licenseUrl": null,
+  "isOpenLicense": false,
+  "downloads": 2526900,
+  "downloadsMonth": 13,
+  "downloadsWeek": 5,
+  "rating": null,
+  "reviewsCount": null,
+  "itemSize": 7229626,
+  "formats": [
+    "JSON",
+    "ZIP"
+  ],
+  "collections": [
+    "opensource_media",
+    "community"
+  ],
+  "subjects": [
+    "FSR&SBRA"
+  ],
+  "description": "FSR&SBRA",
+  "url": "https://archive.org/details/funnysmsrt-bra",
+  "detailsUrl": "https://archive.org/details/funnysmsrt-bra",
+  "thumbnailUrl": "https://archive.org/services/img/funnysmsrt-bra",
+  "files": []
+},
+{
+  "recordType": "archive_item",
+  "identifier": "clashofclans_201803",
+  "title": "clashofclans",
+  "mediaType": "texts",
+  "creator": null,
+  "publisher": null,
+  "date": null,
+  "publicDate": "2018-03-22",
+  "language": "eng",
+  "licenseUrl": "http://creativecommons.org/publicdomain/mark/1.0/",
+  "isOpenLicense": true,
+  "downloads": 2494906,
+  "downloadsMonth": 35,
+  "downloadsWeek": 19,
+  "rating": null,
+  "reviewsCount": null,
+  "itemSize": 51700,
+  "formats": [
+    "Unknown"
+  ],
+  "collections": [
+    "opensource_media",
+    "community"
+  ],
+  "subjects": [
+    "DDSDS"
+  ],
+  "description": "DSDSDS",
+  "url": "https://archive.org/details/clashofclans_201803",
+  "detailsUrl": "https://archive.org/details/clashofclans_201803",
+  "thumbnailUrl": "https://archive.org/services/img/clashofclans_201803",
+  "files": []
+},
+{
+  "recordType": "archive_item",
+  "identifier": "Cantorion_sheet_music_collection_3",
+  "title": "Cantorion sheet music collection (part 3)",
+  "mediaType": "texts",
+  "creator": null,
+  "publisher": null,
+  "date": null,
+  "publicDate": "2009-08-05",
+  "language": "English",
+  "licenseUrl": null,
+  "isOpenLicense": false,
+  "downloads": 2428518,
+  "downloadsMonth": 11857,
+  "downloadsWeek": 2642,
+  "rating": null,
+  "reviewsCount": 1,
+  "itemSize": 16827600858,
+  "formats": [
+    "Additional Text PDF",
+    "Animated GIF",
+    "DjVu",
+    "DjVuTXT",
+    "Image Container PDF",
+    "JPEG Thumb"
+  ],
+  "collections": [
+    "folkscanomy_music",
+    "folkscanomy"
+  ],
+  "subjects": [
+    "sheet music"
+  ],
+  "description": null,
+  "url": "https://archive.org/details/Cantorion_sheet_music_collection_3",
+  "detailsUrl": "https://archive.org/details/Cantorion_sheet_music_collection_3",
+  "thumbnailUrl": "https://archive.org/services/img/Cantorion_sheet_music_collection_3",
+  "files": []
+},
+{
+  "recordType": "archive_item",
+  "identifier": "iamad_daymail_Ta",
+  "title": "ta",
+  "mediaType": "texts",
+  "creator": null,
+  "publisher": null,
+  "date": null,
+  "publicDate": "2019-06-17",
+  "language": null,
+  "licenseUrl": null,
+  "isOpenLicense": false,
+  "downloads": 2415283,
+  "downloadsMonth": 13,
+  "downloadsWeek": 3,
+  "rating": null,
+  "reviewsCount": null,
+  "itemSize": 12555,
+  "formats": [
+    "Unknown"
+  ],
+  "collections": [
+    "opensource_media",
+    "community"
+  ],
+  "subjects": [
+    "ta"
+  ],
+  "description": "ta",
+  "url": "https://archive.org/details/iamad_daymail_Ta",
+  "detailsUrl": "https://archive.org/details/iamad_daymail_Ta",
+  "thumbnailUrl": "https://archive.org/services/img/iamad_daymail_Ta",
+  "files": []
+}]

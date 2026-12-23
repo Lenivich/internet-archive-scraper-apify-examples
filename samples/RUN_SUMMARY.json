@@ -1,0 +1,81 @@
+{
+  "generatedAt": "2026-12-23T09:11:14Z",
+  "mode": "search",
+  "totalRecords": 25,
+  "archiveItemsCount": 25,
+  "waybackSnapshotsCount": 0,
+  "archiveStats": {
+    "totalDownloads": 119336660,
+    "totalFileLinks": 0,
+    "openLicenseCount": 2,
+    "avgRating": 4.18,
+    "mediaTypes": {
+      "texts": 25
+    },
+    "languages": {
+      "English": 9,
+      "eng": 6,
+      "Arabic": 3
+    },
+    "topCreators": [
+      {
+        "creator": "Dudeney, Henry Ernest, 1857-1930",
+        "count": 1
+      },
+      {
+        "creator": "Ghostware",
+        "count": 1
+      },
+      {
+        "creator": "Robert Greene, author of The 48 Laws of Power, has a degree in classical literature. He lives in Los Angeles. Visit his Web site: www.seductionbook.com Joost Elffers is the producer of Viking Studio's best- selling The Secret Language of Birthdays, The Secret Language of Relationships, as well as Play with Your Food. He lives in New York City",
+        "count": 1
+      },
+      {
+        "creator": "Natsu Hyūga",
+        "count": 1
+      }
+    ],
+    "topCollections": [
+      {
+        "collection": "community",
+        "count": 13
+      },
+      {
+        "collection": "folkscanomy",
+        "count": 10
+      },
+      {
+        "collection": "opensource_media",
+        "count": 7
+      },
+      {
+        "collection": "opensource",
+        "count": 5
+      },
+      {
+        "collection": "folkscanomy_miscellaneous",
+        "count": 4
+      },
+      {
+        "collection": "folkscanomy_religion",
+        "count": 3
+      },
+      {
+        "collection": "folkscanomy_music",
+        "count": 2
+      },
+      {
+        "collection": "islamic_studies",
+        "count": 2
+      },
+      {
+        "collection": "folkscanomy_religion_quran",
+        "count": 1
+      },
+      {
+        "collection": "emptyfiles",
+        "count": 1
+      }
+    ]
+  }
+}
